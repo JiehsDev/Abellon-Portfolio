@@ -1,0 +1,262 @@
+:root {
+  --bg: #386641;
+  --secondary: #f97a00;
+  --tertiary: #fed16a;
+  --light: #fff4a4;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  font-family: "Winky Sans", sans-serif;
+  padding: 0;
+  margin: 0;
+  color: var(--bg);
+}
+a,
+button {
+  cursor: pointer;
+}
+header {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  background-color: var(--bg);
+  padding: 20px;
+  align-items: center;
+  box-shadow: 5px 5px 10px var(--bg);
+  h1 {
+    color: var(--light);
+  }
+  ul {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    li {
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      cursor: pointer;
+      a {
+        color: var(--light);
+        text-decoration: none;
+      }
+    }
+    li:hover {
+      background-color: var(--light);
+      a {
+        color: var(--bg);
+      }
+    }
+  }
+}
+
+section {
+  min-height: 600px;
+  display: flex;
+}
+#home {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 5rem;
+  .intro {
+    h2 {
+      margin: 1rem 0 0 0;
+    }
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 1rem;
+    align-items: start;
+    gap: 10px;
+    .intro-btn {
+      align-items: start;
+    }
+  }
+  address {
+    display: flex;
+    ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 2rem;
+      li {
+        a {
+          font-size: 2rem;
+          i {
+            padding: 0.5rem;
+            border-radius: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+button {
+  border-radius: 5rem;
+  border: none;
+  background-color: var(--bg);
+  color: var(--light);
+  padding: 10px 20px;
+}
+button:hover {
+  background-color: var(--light);
+  color: var(--bg);
+}
+i:hover {
+  background-color: var(--bg);
+  color: var(--light);
+}
+.profile-pic {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  border-radius: 50%;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#about,
+#skills,
+#projects,
+#contact {
+  flex-direction: column;
+}
+#about {
+  background-color: var(--bg);
+  color: var(--light);
+  align-items: center;
+  p {
+    text-align: center;
+    width: 80%;
+    color: var(--light);
+  }
+  h2 {
+    color: var(--light);
+  }
+  gap: 20px;
+  caption {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--light);
+  }
+  table {
+    border: 1px solid var(--light);
+    margin: 1rem;
+    border-radius: 0.5rem;
+    th,
+    td {
+      padding: 1rem;
+      color: var(--light);
+    }
+  }
+}
+h2 {
+  font-size: 2em;
+  margin: 20px auto;
+}
+#skills {
+  min-height: 200px;
+  ul {
+    margin: 2rem 1rem;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    li {
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      padding: 1rem;
+      color: var(--bg);
+      svg {
+        height: 3rem;
+        fill: var(--bg);
+      }
+    }
+  }
+}
+#projects {
+  background-color: var(--bg);
+  h2 {
+    color: var(--light);
+  }
+  ul {
+    margin: 2rem 1rem;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    li {
+      article {
+        min-height: 200px;
+        background-color: var(--light);
+        width: 150px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0.5rem;
+
+        border-radius: 1rem;
+
+        figure {
+          img {
+            height: 7rem;
+            border-radius: 1rem;
+          }
+        }
+        p {
+          color: var(--bg);
+          text-align: center;
+          font-size: 0.7rem;
+        }
+      }
+
+      h3 {
+        a {
+          color: var(--bg);
+          text-decoration: none;
+        }
+      }
+    }
+  }
+}
+#contact {
+  flex-direction: column;
+  align-items: center;
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 60%;
+    max-width: 400px;
+    label {
+      font-size: 1rem;
+    }
+    input {
+      padding: 0.5rem;
+      border-radius: 2rem;
+    }
+    textarea {
+      padding: 1rem;
+      border-radius: 1rem;
+    }
+  }
+}
+footer {
+  background-color: var(--bg);
+  color: var(--light);
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
